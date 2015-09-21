@@ -4,3 +4,4 @@
 + [Plex](http://plex.tv) support?
 + Hotkeys
 + Interface improvements? (not sure if possible due to research in Xcode UI options)
++ Create [GitHub page](https://pages.github.com)
