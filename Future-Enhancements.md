@@ -5,3 +5,4 @@
 + Hotkeys
 + Interface improvements? (not sure if possible due to research in Xcode UI options)
 + Create [GitHub page](https://pages.github.com)
++ Notification Center widget integration
