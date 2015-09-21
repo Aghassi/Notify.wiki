@@ -1,5 +1,5 @@
 + Detect if Spotify is running ([NSRunningApplication](https://developer.apple.com/library/prerelease/mac/documentation/AppKit/Reference/NSRunningApplication_Class/index.html#//apple_ref/occ/clm/NSRunningApplication/runningApplicationsWithBundleIdentifier))
-+ Detect when Spotify is playing and toggle Play/Pause text
++ ~~Detect when Spotify is playing and toggle Play/Pause text~~
 + iTunes support. Smart defaults for behavior if user is running both Spotify and iTunes
 + [Plex](http://plex.tv) support?
 + Hotkeys
