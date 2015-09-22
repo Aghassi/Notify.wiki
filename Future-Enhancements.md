@@ -6,3 +6,4 @@
 + Interface improvements? (not sure if possible due to research in Xcode UI options)
 + Create [GitHub page](https://pages.github.com)
 + Notification Center widget integration
++ Create .dmg with appropriate icons. [StackOverflow](http://stackoverflow.com/a/28112853/939872) has some info
